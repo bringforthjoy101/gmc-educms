@@ -1,0 +1,10 @@
+{
+  "name": "gmc-educms",
+  "version": "1.0.0",
+  "description": "EduCMS - Educational Content Management System",
+  "engines": { "node": ">=18.0.0" },
+  "scripts": {
+    "build": "cd server && npm install",
+    "start": "node server/server.js"
+  }
+}
